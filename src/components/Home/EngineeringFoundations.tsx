@@ -23,13 +23,6 @@ const learning: LearningItem[] = [
     description:
       "Studying MCP architecture, client-server interactions, security, and trust boundaries.",
   },
-  {
-    title: "Independent Engineering Study",
-    icon: "book",
-    context: "Ongoing",
-    description:
-      "Distributed systems, backend engineering, system design, and evaluation-driven agent development.",
-  },
 ];
 
 export default function EngineeringFoundations() {
