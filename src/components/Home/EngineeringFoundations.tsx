@@ -12,7 +12,7 @@ const learning: LearningItem[] = [
   {
     title: "Model Context Protocol Associate (MCPA)",
     icon: "certificate",
-    context: "Linux Foundation · Certification preparation in progress",
+    context: "Certification preparation in progress",
     description:
       "Studying MCP architecture, client-server interactions, security, and trust boundaries.",
   },
@@ -22,13 +22,9 @@ export default function EngineeringFoundations() {
   return (
     <section id="engineering-foundations" className="scroll-mt-20" aria-labelledby="engineering-foundations-title">
       <SectionHeading tone="learning" id="engineering-foundations-title" showAccent={false}>
-        engineering foundations &amp; continuous learning
+        Linux Foundation · MCPA certification
       </SectionHeading>
       <div className={`rounded-xl border ${sectionTones.learning.border} bg-black p-3 sm:p-4`}>
-        <p className="text-xs text-neutral-300 leading-relaxed mb-4">
-          Building toward applied AI engineering through structured study,
-          hands-on development, and software engineering fundamentals.
-        </p>
         <div className="divide-y divide-neutral-800">
           {learning.map((item) => (
             <div key={item.title} className="flex items-start gap-3 py-3 first:pt-0 last:pb-0">
