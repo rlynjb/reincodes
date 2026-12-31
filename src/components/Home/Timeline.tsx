@@ -69,10 +69,10 @@ function CategoryIcon({ tone, className, solid = false }: { tone: SectionTone; c
 export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
   return (
     <>
-      <ul aria-label="Timeline category legend" role="list" className="mb-12 flex list-none flex-wrap items-center justify-center gap-x-4 gap-y-2.5 p-0 text-center font-mono text-[11px] sm:mb-14 sm:gap-x-5">
+      <ul aria-label="Timeline category legend" role="list" className="mb-12 flex list-none flex-wrap items-center justify-center gap-x-1.5 gap-y-2 p-0 text-center font-mono text-[10px] sm:mb-14 sm:text-[11px]">
         {legend.map(({ tone, label }) => (
-          <li key={tone} className="inline-flex items-center gap-1.5 whitespace-nowrap">
-            <CategoryIcon tone={tone} className="h-3.5 w-3.5 shrink-0" />
+          <li key={tone} className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border ${sectionTones[tone].border} ${sectionTones[tone].surface} px-2 py-1`}>
+            <CategoryIcon tone={tone} className="h-3 w-3 shrink-0 sm:h-3.5 sm:w-3.5" />
             <span className={sectionTones[tone].text}>{label}</span>
           </li>
         ))}
