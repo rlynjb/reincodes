@@ -5,7 +5,7 @@ export default function Implementations() {
   return (
     <section id="from-scratch-implementations" className="scroll-mt-20">
       <SectionHeading tone="implementations" showAccent={false}>
-        implementations · from scratch
+        DSA implementations from scratch
       </SectionHeading>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">

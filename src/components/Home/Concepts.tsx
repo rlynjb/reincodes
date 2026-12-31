@@ -6,7 +6,7 @@ export default function Concepts() {
   return (
     <section id="interactive-visualizers" className="scroll-mt-20">
       <SectionHeading tone="visualizers" showAccent={false}>
-        concepts · interactive visualizers
+        DSA interactive visualizers
       </SectionHeading>
 
       <div className={`grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-6 rounded-xl border ${sectionTones.visualizers.border} ${sectionTones.visualizers.surface} p-3 sm:p-4`}>
