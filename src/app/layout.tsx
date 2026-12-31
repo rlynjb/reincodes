@@ -31,7 +31,7 @@ export default function RootLayout({
               href={"/"}
             >
               <h1 className="text-xl leading-none">
-                Reincodes
+                reincodes
               </h1>
             </Link>
 
