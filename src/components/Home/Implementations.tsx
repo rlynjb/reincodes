@@ -3,12 +3,12 @@ import { IMPLEMENTATIONS } from "./conceptsData";
 
 export default function Implementations() {
   return (
-    <section id="from-scratch-implementations" className="mb-14 scroll-mt-20">
-      <SectionHeading tone="implementations">
+    <section id="from-scratch-implementations" className="scroll-mt-20">
+      <SectionHeading tone="implementations" showAccent={false}>
         implementations · from scratch
       </SectionHeading>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
         {IMPLEMENTATIONS.map((impl) => (
           <a
             key={impl.href + impl.title}
@@ -29,9 +29,9 @@ export default function Implementations() {
                 <span className="text-neutral-700 group-hover:text-neutral-400 transition-colors text-sm">↗</span>
               )}
             </div>
-            <span className="text-sm font-mono text-neutral-300">{impl.title}</span>
+            <span className="break-words text-sm font-mono text-neutral-300">{impl.title}</span>
             {!impl.wip && (
-              <span className="text-[11px] text-neutral-600 font-mono">{impl.meta}</span>
+              <span className="break-words text-[11px] text-neutral-400 font-mono">{impl.meta}</span>
             )}
           </a>
         ))}

@@ -10,13 +10,6 @@ type LearningItem = {
 
 const learning: LearningItem[] = [
   {
-    title: "Interview Kickstart",
-    icon: "graduation",
-    context: "Structured technical education",
-    description:
-      "Front-end engineering and applied agentic AI coursework, with a focus on data structures, algorithms, and system design.",
-  },
-  {
     title: "Model Context Protocol Associate (MCPA)",
     icon: "certificate",
     context: "Linux Foundation · Certification preparation in progress",
@@ -27,11 +20,11 @@ const learning: LearningItem[] = [
 
 export default function EngineeringFoundations() {
   return (
-    <section id="engineering-foundations" className="mb-14 scroll-mt-20" aria-labelledby="engineering-foundations-title">
-      <SectionHeading tone="learning" id="engineering-foundations-title">
+    <section id="engineering-foundations" className="scroll-mt-20" aria-labelledby="engineering-foundations-title">
+      <SectionHeading tone="learning" id="engineering-foundations-title" showAccent={false}>
         engineering foundations &amp; continuous learning
       </SectionHeading>
-      <div className="rounded-xl border border-neutral-800 bg-black p-4">
+      <div className="rounded-xl border border-neutral-800 bg-black p-3 sm:p-4">
         <p className="text-xs text-neutral-300 leading-relaxed mb-4">
           Building toward applied AI engineering through structured study,
           hands-on development, and software engineering fundamentals.
@@ -41,7 +34,7 @@ export default function EngineeringFoundations() {
             <div key={item.title} className="flex items-start gap-3 py-3 first:pt-0 last:pb-0">
               <PortfolioIcon name={item.icon} />
               <div className="min-w-0 flex-1">
-                <h3 className="text-sm font-medium">{item.title}</h3>
+                <h3 className="break-words text-sm font-medium">{item.title}</h3>
                 <p className="mt-1 text-[11px] text-neutral-500">
                   {item.context}
                 </p>
