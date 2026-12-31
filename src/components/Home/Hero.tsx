@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="mb-14">
+    <section className="mb-7 sm:mb-8">
       <h1 className="text-2xl font-medium mb-1.5">hi, i&apos;m rein.</h1>
       <p className="text-[15px] text-neutral-300 leading-relaxed">
         I&apos;m a software engineer with 9 yrs of experience in front-end engineering, now expanding into backend, full-stack, and applied AI development.
