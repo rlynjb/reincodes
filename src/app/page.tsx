@@ -63,9 +63,9 @@ const entries: TimelineEntry[] = [
   },
   {
     id: "visualizers",
-    year: "2025",
-    dateTime: "2025",
-    detail: "since Dec 2024",
+    year: "2024",
+    dateTime: "2024-08",
+    detail: "Aug – Jun 2025",
     tone: "visualizers",
     content: <Concepts />,
     evidence: {
@@ -75,9 +75,9 @@ const entries: TimelineEntry[] = [
   },
   {
     id: "implementations",
-    year: "2025",
-    dateTime: "2025",
-    detail: "early year",
+    year: "2024",
+    dateTime: "2024-08",
+    detail: "Aug – Jun 2025",
     tone: "implementations",
     content: <Implementations />,
     evidence: {
@@ -89,7 +89,7 @@ const entries: TimelineEntry[] = [
     id: "foundations-education",
     year: "2024",
     dateTime: "2024-08",
-    detail: "– 2025",
+    detail: "Aug – Jun 2025",
     tone: "learning",
     content: <InterviewKickstart course="foundations" />,
   },
