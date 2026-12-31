@@ -56,7 +56,7 @@ export default function CommunityInvolvement() {
                 <a href="https://events.linuxfoundation.org/archive/2026/agntcon-mcpcon-north-america/" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#59C8A4]">AGNTCon + MCPCon North America 2026</a>
               </h3>
             <p className="mt-1 text-[11px] text-neutral-400">
-              <time dateTime="2026-10-22">Oct 22</time>–<time dateTime="2026-10-23">23, 2026</time> · San Jose, California
+              Conference Attendee · <time dateTime="2026-10-22">Oct 22</time>–<time dateTime="2026-10-23">23, 2026</time> · San Jose, California
             </p>
             <p className="mt-2 text-xs leading-relaxed text-neutral-300">
               Attended the conference to explore agentic engineering, MCP, multi-agent systems, evaluation, and interoperability.

@@ -4,7 +4,7 @@ import PortfolioIcon from "./PortfolioIcon";
 const courses = {
   foundations: {
     id: "engineering-education",
-    heading: "engineering education · foundations",
+    heading: "foundations",
     context: "Front-End Software Engineer Program · Aug 2024 – Jun 2025",
     description: "Strengthening engineering fundamentals through structured study of data structures, algorithms, and system design.",
   },
