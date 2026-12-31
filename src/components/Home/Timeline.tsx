@@ -18,13 +18,61 @@ const legend: { tone: SectionTone; label: string }[] = [
   { tone: "community", label: "community involvement" },
 ];
 
+// The same outline icon identifies each category in the legend and timeline.
+function categoryTone(tone: SectionTone) {
+  return tone === "visualizers" || tone === "implementations" ? "projects" : tone;
+}
+
+function CategoryIcon({ tone, className }: { tone: SectionTone; className: string }) {
+  const category = categoryTone(tone);
+
+  return (
+    <svg
+      aria-hidden="true"
+      className={`${className} ${sectionTones[tone].text}`}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      {category === "career" && (
+        <>
+          <rect x="3" y="7" width="18" height="14" rx="2" />
+          <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a22 22 0 0 0 18 0M10 13h4v2h-4z" />
+        </>
+      )}
+      {category === "projects" && (
+        <>
+          <rect x="3" y="3" width="8" height="8" rx="1.5" />
+          <rect x="13" y="3" width="8" height="8" rx="1.5" />
+          <rect x="3" y="13" width="8" height="8" rx="1.5" />
+          <path d="m16 13 5 3-3 5-5-3 3-5Z" />
+        </>
+      )}
+      {category === "learning" && (
+        <>
+          <path d="m2 9 10-5 10 5-10 5L2 9ZM6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6" />
+        </>
+      )}
+      {category === "community" && (
+        <>
+          <circle cx="9" cy="8" r="3" />
+          <path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M17 14a5 5 0 0 1 4 5v1" />
+        </>
+      )}
+    </svg>
+  );
+}
+
 export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
   return (
     <>
-      <ul aria-label="Timeline color legend" role="list" className="mb-12 flex list-none flex-wrap items-center justify-center gap-x-4 gap-y-2.5 p-0 text-center font-mono text-[11px] sm:mb-14 sm:gap-x-5">
+      <ul aria-label="Timeline category legend" role="list" className="mb-12 flex list-none flex-wrap items-center justify-center gap-x-4 gap-y-2.5 p-0 text-center font-mono text-[11px] sm:mb-14 sm:gap-x-5">
         {legend.map(({ tone, label }) => (
           <li key={tone} className="inline-flex items-center gap-1.5 whitespace-nowrap">
-            <span aria-hidden="true" className={`h-2.5 w-2.5 shrink-0 rounded-full ${sectionTones[tone].accent}`} />
+            <CategoryIcon tone={tone} className="h-3.5 w-3.5 shrink-0" />
             <span className={sectionTones[tone].text}>{label}</span>
           </li>
         ))}
@@ -35,7 +83,7 @@ export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
           return (
             <li
               key={entry.id}
-              className="grid grid-cols-[43px_12px_minmax(0,1fr)] items-start gap-x-2 sm:grid-cols-[66px_18px_minmax(0,1fr)] sm:gap-x-3"
+              className="grid grid-cols-[43px_20px_minmax(0,1fr)] items-start gap-x-2 sm:grid-cols-[66px_24px_minmax(0,1fr)] sm:gap-x-3"
             >
               <div className="pt-0.5 text-right leading-tight">
                 {entry.dateTime ? (
@@ -53,11 +101,12 @@ export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
               </div>
               <div aria-hidden="true" className="relative self-stretch">
                 {!last && (
-                  <span className="absolute -bottom-[9px] left-1/2 top-[9px] w-px -translate-x-1/2 bg-neutral-700" />
+                  <span className="absolute bottom-1 left-1/2 top-[22px] w-px -translate-x-1/2 bg-neutral-700 sm:top-[25px]" />
                 )}
-                <span className={`absolute left-1/2 top-[4px] h-[11px] w-[11px] -translate-x-1/2 rounded-full ${sectionTones[entry.tone].accent} ${index === 0 ? "ring-4 ring-[#A193EB]/20" : "ring-2 ring-black"}`} />
+                <CategoryIcon tone={entry.tone} className="absolute left-1/2 top-0.5 h-[18px] w-[18px] -translate-x-1/2 sm:h-5 sm:w-5" />
               </div>
               <div className={`min-w-0 ${last ? "" : "pb-10 sm:pb-12"}`}>
+                <span className="sr-only">{legend.find(({ tone }) => tone === categoryTone(entry.tone))?.label}</span>
                 {entry.content}
                 {entry.evidence && (
                   <a
