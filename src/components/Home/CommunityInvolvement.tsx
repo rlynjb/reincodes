@@ -18,6 +18,20 @@ const conferencePhotos = [
     height: 1536,
     position: "50% 28%",
   },
+  {
+    src: "/community/agntcon-mcpcon-2026-drawing-robot.webp",
+    alt: "A robotic arm drawing a conference-themed caricature at AGNTCon and MCPCon",
+    width: 863,
+    height: 1536,
+    position: "50% 68%",
+  },
+  {
+    src: "/community/agntcon-mcpcon-2026-humanoid-robot.webp",
+    alt: "A conference attendee posing with a humanoid robot on the AGNTCon and MCPCon expo floor",
+    width: 1152,
+    height: 1536,
+    position: "50% 45%",
+  },
 ];
 
 export default function CommunityInvolvement() {
