@@ -32,7 +32,9 @@ export default function CommunityInvolvement() {
           <PortfolioIcon name="community" />
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <h3 className="break-words text-sm font-medium">Agentic AI Foundation (AAIF)</h3>
+              <h3 className="break-words text-sm font-medium">
+                <a href="https://aaif.io/" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#59C8A4]">Agentic AI Foundation (AAIF)</a>
+              </h3>
               <span className="text-[11px] text-neutral-500">2026 – present</span>
             </div>
             <p className="mt-1 text-[11px] text-neutral-500">
@@ -45,20 +47,14 @@ export default function CommunityInvolvement() {
           AI standards, interoperability guidance, and community proposals are
           developed.
         </p>
-        <a
-          href="https://aaif.io/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-3 inline-block text-xs text-neutral-400 underline underline-offset-4 hover:text-white"
-        >
-          About AAIF <span aria-hidden="true">↗</span>
-        </a>
       </div>
       <div className={`mt-3 rounded-xl border ${sectionTones.community.border} bg-black p-3 sm:p-4`}>
         <div className="flex items-start gap-3">
           <PortfolioIcon name="community" />
           <div className="min-w-0 flex-1">
-            <h3 className="break-words text-sm font-medium">AGNTCon + MCPCon North America 2026</h3>
+            <h3 className="break-words text-sm font-medium">
+                <a href="https://events.linuxfoundation.org/archive/2026/agntcon-mcpcon-north-america/" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#59C8A4]">AGNTCon + MCPCon North America 2026</a>
+              </h3>
             <p className="mt-1 text-[11px] text-neutral-400">
               <time dateTime="2026-10-22">Oct 22</time>–<time dateTime="2026-10-23">23, 2026</time> · San Jose, California
             </p>
@@ -89,14 +85,6 @@ export default function CommunityInvolvement() {
             </a>
           ))}
         </div>
-        <a
-          href="https://events.linuxfoundation.org/archive/2026/agntcon-mcpcon-north-america/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-3 inline-block text-xs text-neutral-400 underline underline-offset-4 hover:text-white"
-        >
-          Conference website <span aria-hidden="true">↗</span>
-        </a>
       </div>
     </section>
   );
