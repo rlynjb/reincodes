@@ -2,7 +2,7 @@ import SectionHeading, { sectionTones } from "./SectionHeading";
 
 type PersonalProjectDetails = {
   title: string;
-  subtitle: string;
+  subtitle?: string;
   description: string;
   focus: string;
   links?: { label: string; href: string }[];
@@ -11,7 +11,6 @@ type PersonalProjectDetails = {
 const projects: Record<"dotskills" | "loomiconnect", PersonalProjectDetails> = {
   dotskills: {
     title: "DotSkills",
-    subtitle: "Ongoing personal project",
     description:
       "An evolving collection of reusable AI skills and a personal learning project for applying engineering principles to agentic systems.",
     focus:
@@ -40,8 +39,10 @@ export default function PersonalProject({ project }: { project: keyof typeof pro
         {item.title}
       </SectionHeading>
       <article className={`rounded-xl border ${sectionTones.projects.border} bg-black p-3 sm:p-4`}>
-        <h3 className="break-words text-sm font-medium">{item.subtitle}</h3>
-        <p className="mt-2 text-xs leading-relaxed text-neutral-300">{item.description}</p>
+        {item.subtitle && (
+          <h3 className="break-words text-sm font-medium">{item.subtitle}</h3>
+        )}
+        <p className={`${item.subtitle ? "mt-2 " : ""}text-xs leading-relaxed text-neutral-300`}>{item.description}</p>
         <p className="mt-2 break-words font-mono text-[11px] text-neutral-400">{item.focus}</p>
         {item.links && (
           <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
