@@ -1,5 +1,25 @@
+import Image from "next/image";
 import SectionHeading from "./SectionHeading";
 import PortfolioIcon from "./PortfolioIcon";
+
+const basePath = process.env.NODE_ENV === "production" ? "/reincodes" : "";
+
+const conferencePhotos = [
+  {
+    src: "/community/agntcon-mcpcon-2026-expo.webp",
+    alt: "Attendees on the AGNTCon and MCPCon conference expo floor",
+    width: 1536,
+    height: 1024,
+    position: "50% 50%",
+  },
+  {
+    src: "/community/agntcon-mcpcon-2026-book-signing.webp",
+    alt: "Conference attendees posing with the AI Agents in Kubernetes book at a signing table",
+    width: 1152,
+    height: 1536,
+    position: "50% 28%",
+  },
+];
 
 export default function CommunityInvolvement() {
   return (
@@ -48,15 +68,25 @@ export default function CommunityInvolvement() {
           </div>
         </div>
         <div className="mt-3 grid grid-cols-2 gap-2" aria-label="Conference photographs">
-          {[1, 2].map((photo) => (
-            <div
-              key={photo}
-              role="img"
-              aria-label={`Conference photo ${photo} placeholder`}
-              className="flex aspect-[4/3] min-w-0 items-center justify-center rounded-md border border-dashed border-neutral-700 bg-neutral-900 px-1 text-center font-mono text-[10px] text-neutral-400 sm:text-xs"
+          {conferencePhotos.map((photo) => (
+            <a
+              key={photo.src}
+              href={`${basePath}${photo.src}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`View full photograph: ${photo.alt} (opens in a new tab)`}
+              className="group block aspect-[4/3] min-w-0 overflow-hidden rounded-md border border-neutral-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#59C8A4]"
             >
-              photo {photo}
-            </div>
+              <Image
+                src={`${basePath}${photo.src}`}
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                loading="lazy"
+                className="h-full w-full object-cover transition group-hover:opacity-90"
+                style={{ objectPosition: photo.position }}
+              />
+            </a>
           ))}
         </div>
         <a
