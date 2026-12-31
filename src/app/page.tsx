@@ -6,8 +6,17 @@ import Implementations from "@/components/Home/Implementations";
 import InterviewKickstart from "@/components/Home/InterviewKickstart";
 import CareerExperience from "@/components/Home/CareerExperience";
 import Timeline, { type TimelineEntry } from "@/components/Home/Timeline";
+import PersonalProject from "@/components/Home/PersonalProject";
 
 const entries: TimelineEntry[] = [
+  {
+    id: "dotskills",
+    year: "2026",
+    dateTime: "2026",
+    detail: "present",
+    tone: "projects",
+    content: <PersonalProject project="dotskills" />,
+  },
   {
     id: "continuous-learning",
     year: "2026",
@@ -31,6 +40,18 @@ const entries: TimelineEntry[] = [
     detail: "present",
     tone: "career",
     content: <CareerExperience role="switch-fullstack-iii" />,
+  },
+  {
+    id: "loomiconnect",
+    year: "2026",
+    dateTime: "2026-05-27",
+    detail: "May 27",
+    tone: "projects",
+    content: <PersonalProject project="loomiconnect" />,
+    evidence: {
+      href: "https://github.com/rlynjb/blooming_insights/commit/a635ee598681a9cbe0f29f2e8dd3e174d043c054",
+      label: "May 27, 2026 · initial commit",
+    },
   },
   {
     id: "ai-education",
