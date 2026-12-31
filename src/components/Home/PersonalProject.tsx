@@ -11,9 +11,9 @@ type PersonalProjectDetails = {
 const projects: Record<"dotskills" | "loomiconnect", PersonalProjectDetails> = {
   dotskills: {
     title: "DotSkills",
-    subtitle: "Ongoing personal project · Private repository",
+    subtitle: "Ongoing personal project",
     description:
-      "A private, evolving collection of reusable AI skills and a personal learning project for applying engineering principles to agentic systems.",
+      "An evolving collection of reusable AI skills and a personal learning project for applying engineering principles to agentic systems.",
     focus:
       "Skill engineering · Workflow engineering · Harness engineering · MCP integration · AI evaluation & reliability",
   },
@@ -21,7 +21,7 @@ const projects: Record<"dotskills" | "loomiconnect", PersonalProjectDetails> = {
     title: "LoomiConnect",
     subtitle: "Blooming Insights · AI-powered e-commerce analyst",
     description:
-      "Started as a hackathon project and evolved into a multi-agent e-commerce analyst that monitors performance, diagnoses issues, and recommends actionable improvements. Presents evidence-backed insights and was extended with MCP integration, evaluation, and reliability controls.",
+      "A hackathon project to gain hands-on experience building a multi-agent e-commerce system that monitors performance, diagnoses issues, and recommends actionable improvements.",
     focus: "Next.js · React · TypeScript · Anthropic Claude · MCP · Agent orchestration · AI evaluation",
     links: [
       { label: "Live app", href: "https://blooming-insights.vercel.app/" },
