@@ -1,5 +1,4 @@
 import SectionHeading, { sectionTones } from "./SectionHeading";
-import PortfolioIcon from "./PortfolioIcon";
 
 const courses = {
   foundations: {
@@ -25,13 +24,10 @@ export default function InterviewKickstart({ course }: { course: keyof typeof co
         {item.heading}
       </SectionHeading>
       <div className={`rounded-xl border ${sectionTones.learning.border} ${sectionTones.learning.surface} p-3 sm:p-4`}>
-        <div className="flex items-start gap-3">
-          <PortfolioIcon name="graduation" />
-          <div className="min-w-0 flex-1">
-            <h3 className="break-words text-sm font-medium">Interview Kickstart</h3>
-            <p className="mt-1 text-[11px] text-neutral-400">{item.context}</p>
-            <p className="mt-2 text-xs leading-relaxed text-neutral-300">{item.description}</p>
-          </div>
+        <div className="min-w-0">
+          <h3 className="break-words text-sm font-medium">Interview Kickstart</h3>
+          <p className="mt-1 text-[11px] text-neutral-400">{item.context}</p>
+          <p className="mt-2 text-xs leading-relaxed text-neutral-300">{item.description}</p>
         </div>
       </div>
     </section>
