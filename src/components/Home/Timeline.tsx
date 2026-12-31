@@ -21,11 +21,12 @@ const legend: { tone: SectionTone; label: string }[] = [
 export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
   return (
     <>
-      <ul aria-label="Timeline color legend" role="list" className="mb-7 flex list-none flex-wrap items-center gap-x-4 gap-y-2.5 p-0 font-mono text-[11px] text-neutral-300 sm:gap-x-5">
+      <hr className="mb-5 border-0 border-t border-neutral-800" />
+      <ul aria-label="Timeline color legend" role="list" className="mb-7 flex list-none flex-wrap items-center gap-x-4 gap-y-2.5 p-0 font-mono text-[11px] sm:gap-x-5">
         {legend.map(({ tone, label }) => (
           <li key={tone} className="inline-flex items-center gap-1.5 whitespace-nowrap">
             <span aria-hidden="true" className={`h-2.5 w-2.5 shrink-0 rounded-full ${sectionTones[tone].accent}`} />
-            <span>{label}</span>
+            <span className={sectionTones[tone].text}>{label}</span>
           </li>
         ))}
       </ul>
