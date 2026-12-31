@@ -44,8 +44,8 @@ const entries: TimelineEntry[] = [
   {
     id: "loomiconnect",
     year: "2026",
-    dateTime: "2026-05-27",
-    detail: "May 27",
+    dateTime: "2026-05-28",
+    detail: "May 28–Jun 4",
     tone: "projects",
     content: <PersonalProject project="loomiconnect" />,
     evidence: {
