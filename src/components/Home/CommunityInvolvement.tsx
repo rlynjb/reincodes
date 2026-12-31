@@ -25,7 +25,7 @@ export default function CommunityInvolvement() {
   return (
     <section id="community-involvement" className="scroll-mt-20" aria-labelledby="community-involvement-title">
       <SectionHeading tone="community" id="community-involvement-title" showAccent={false}>
-        AI community &amp; conference
+        Linux Foundation · AGNTCon + MCPCon conference
       </SectionHeading>
       <div className={`rounded-xl border ${sectionTones.community.border} bg-black p-3 sm:p-4`}>
         <div className="flex items-start gap-3">
