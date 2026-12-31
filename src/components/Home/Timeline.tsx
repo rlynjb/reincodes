@@ -23,13 +23,13 @@ function categoryTone(tone: SectionTone) {
   return tone === "visualizers" || tone === "implementations" ? "projects" : tone;
 }
 
-function CategoryIcon({ tone, className }: { tone: SectionTone; className: string }) {
+function CategoryIcon({ tone, className, solid = false }: { tone: SectionTone; className: string; solid?: boolean }) {
   const category = categoryTone(tone);
 
   return (
     <svg
       aria-hidden="true"
-      className={`${className} ${sectionTones[tone].text}`}
+      className={`${className} ${solid ? "text-black" : sectionTones[tone].text}`}
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
@@ -83,7 +83,7 @@ export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
           return (
             <li
               key={entry.id}
-              className="grid grid-cols-[43px_20px_minmax(0,1fr)] items-start gap-x-2 sm:grid-cols-[66px_24px_minmax(0,1fr)] sm:gap-x-3"
+              className="grid grid-cols-[43px_28px_minmax(0,1fr)] items-start gap-x-2 sm:grid-cols-[66px_32px_minmax(0,1fr)] sm:gap-x-3"
             >
               <div className="pt-0.5 text-right leading-tight">
                 {entry.dateTime ? (
@@ -101,9 +101,11 @@ export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
               </div>
               <div aria-hidden="true" className="relative self-stretch">
                 {!last && (
-                  <span className="absolute bottom-1 left-1/2 top-[22px] w-px -translate-x-1/2 bg-neutral-700 sm:top-[25px]" />
+                  <span className="absolute bottom-2 left-1/2 top-[27px] w-px -translate-x-1/2 bg-neutral-700 sm:top-[30px]" />
                 )}
-                <CategoryIcon tone={entry.tone} className="absolute left-1/2 top-0.5 h-[18px] w-[18px] -translate-x-1/2 sm:h-5 sm:w-5" />
+                <span className={`absolute -top-1 left-1/2 flex h-7 w-7 -translate-x-1/2 items-center justify-center rounded-full ${sectionTones[entry.tone].accent} sm:-top-[6px] sm:h-8 sm:w-8`}>
+                  <CategoryIcon tone={entry.tone} solid className="h-[17px] w-[17px] sm:h-[19px] sm:w-[19px]" />
+                </span>
               </div>
               <div className={`min-w-0 ${last ? "" : "pb-10 sm:pb-12"}`}>
                 <span className="sr-only">{legend.find(({ tone }) => tone === categoryTone(entry.tone))?.label}</span>
