@@ -5,14 +5,14 @@ const courses = {
   foundations: {
     id: "engineering-education",
     heading: "engineering education · foundations",
-    context: "Front-end engineering coursework",
+    context: "Front-End Software Engineer Program · Aug 2024 – Jun 2025",
     description: "Strengthening engineering fundamentals through structured study of data structures, algorithms, and system design.",
   },
   ai: {
     id: "applied-ai-education",
     heading: "applied AI education",
-    context: "Applied Agentic AI coursework",
-    description: "Expanding from traditional software engineering into AI agents, system design, and practical AI development.",
+    context: "Applied Agentic AI Program · Aug–Nov 2025",
+    description: "Studied agentic system architecture, retrieval-augmented generation, tool calling, prompt engineering, and multi-agent workflows.",
   },
 } as const;
 

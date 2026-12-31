@@ -4,6 +4,7 @@ import CommunityInvolvement from "@/components/Home/CommunityInvolvement";
 import Concepts from "@/components/Home/Concepts";
 import Implementations from "@/components/Home/Implementations";
 import InterviewKickstart from "@/components/Home/InterviewKickstart";
+import CareerExperience from "@/components/Home/CareerExperience";
 import Timeline, { type TimelineEntry } from "@/components/Home/Timeline";
 
 const entries: TimelineEntry[] = [
@@ -24,9 +25,18 @@ const entries: TimelineEntry[] = [
     content: <CommunityInvolvement />,
   },
   {
+    id: "switch-fullstack-iii",
+    year: "2026",
+    dateTime: "2026-08",
+    detail: "present",
+    tone: "career",
+    content: <CareerExperience role="switch-fullstack-iii" />,
+  },
+  {
     id: "ai-education",
     year: "2025",
-    dateTime: "2025",
+    dateTime: "2025-08",
+    detail: "Aug–Nov",
     tone: "learning",
     content: <InterviewKickstart course="ai" />,
   },
@@ -56,9 +66,43 @@ const entries: TimelineEntry[] = [
   },
   {
     id: "foundations-education",
-    year: "Earlier",
+    year: "2024",
+    dateTime: "2024-08",
+    detail: "– 2025",
     tone: "learning",
     content: <InterviewKickstart course="foundations" />,
+  },
+  {
+    id: "switch-frontend-iii",
+    year: "2024",
+    dateTime: "2024-01",
+    detail: "– 2026",
+    tone: "career",
+    content: <CareerExperience role="switch-frontend-iii" />,
+  },
+  {
+    id: "switch-frontend-ii",
+    year: "2021",
+    dateTime: "2021-12",
+    detail: "– 2023",
+    tone: "career",
+    content: <CareerExperience role="switch-frontend-ii" />,
+  },
+  {
+    id: "switch-frontend-i",
+    year: "2017",
+    dateTime: "2017-08",
+    detail: "– 2021",
+    tone: "career",
+    content: <CareerExperience role="switch-frontend-i" />,
+  },
+  {
+    id: "earlier-experience",
+    year: "2012",
+    dateTime: "2012",
+    detail: "– 2017",
+    tone: "career",
+    content: <CareerExperience role="earlier-experience" />,
   },
 ];
 

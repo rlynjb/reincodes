@@ -1,15 +1,16 @@
 import type { ReactNode } from "react";
 
-export type SectionTone = "projects" | "learning" | "community" | "visualizers" | "implementations";
+export type SectionTone = "projects" | "career" | "learning" | "community" | "visualizers" | "implementations";
 
 // Use the same color families as the badges in "Inside This Portfolio."
 // Small brighter accents stay visible on black without adding large colored panels.
 export const sectionTones: Record<SectionTone, { accent: string; text: string }> = {
-  projects: { accent: "bg-[#C76A8A]", text: "text-[#C76A8A]" },
+  projects: { accent: "bg-[#69B8DB]", text: "text-[#69B8DB]" },
+  career: { accent: "bg-[#E6C75A]", text: "text-[#E6C75A]" },
   learning: { accent: "bg-[#A193EB]", text: "text-[#A193EB]" },
   community: { accent: "bg-[#59C8A4]", text: "text-[#59C8A4]" },
   visualizers: { accent: "bg-[#69B8DB]", text: "text-[#69B8DB]" },
-  implementations: { accent: "bg-[#A1A1AA]", text: "text-[#A1A1AA]" },
+  implementations: { accent: "bg-[#69B8DB]", text: "text-[#69B8DB]" },
 };
 
 export default function SectionHeading({

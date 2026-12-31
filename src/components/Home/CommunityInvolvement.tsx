@@ -38,15 +38,35 @@ export default function CommunityInvolvement() {
         <div className="flex items-start gap-3">
           <PortfolioIcon name="community" />
           <div className="min-w-0 flex-1">
-            <h3 className="break-words text-sm font-medium">AgentCon &amp; MCPCon 2026</h3>
+            <h3 className="break-words text-sm font-medium">AGNTCon + MCPCon North America 2026</h3>
             <p className="mt-1 text-[11px] text-neutral-400">
-              <time dateTime="2026-10">October 2026</time> · San Jose, California
+              <time dateTime="2026-10-22">Oct 22</time>–<time dateTime="2026-10-23">23, 2026</time> · San Jose, California
             </p>
             <p className="mt-2 text-xs leading-relaxed text-neutral-300">
-              Conference attendance focused on agentic AI, MCP, and emerging AI engineering practices.
+              Attended the conference to explore agentic engineering, MCP, multi-agent systems, evaluation, and interoperability.
             </p>
           </div>
         </div>
+        <div className="mt-3 grid grid-cols-2 gap-2" aria-label="Conference photographs">
+          {[1, 2].map((photo) => (
+            <div
+              key={photo}
+              role="img"
+              aria-label={`Conference photo ${photo} placeholder`}
+              className="flex aspect-[4/3] min-w-0 items-center justify-center rounded-md border border-dashed border-neutral-700 bg-neutral-900 px-1 text-center font-mono text-[10px] text-neutral-400 sm:text-xs"
+            >
+              photo {photo}
+            </div>
+          ))}
+        </div>
+        <a
+          href="https://events.linuxfoundation.org/archive/2026/agntcon-mcpcon-north-america/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-block text-xs text-neutral-400 underline underline-offset-4 hover:text-white"
+        >
+          Conference website <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </section>
   );

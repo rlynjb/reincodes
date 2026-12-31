@@ -13,7 +13,7 @@ export type TimelineEntry = {
 
 export default function Timeline({ entries }: { entries: TimelineEntry[] }) {
   return (
-    <ol aria-label="Engineering journey, recent milestones first" className="m-0 list-none p-0">
+    <ol aria-label="Career and engineering journey, recent milestones first" className="m-0 list-none p-0">
       {entries.map((entry, index) => {
         const last = index === entries.length - 1;
         return (
