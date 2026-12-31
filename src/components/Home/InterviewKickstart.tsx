@@ -1,4 +1,4 @@
-import SectionHeading from "./SectionHeading";
+import SectionHeading, { sectionTones } from "./SectionHeading";
 import PortfolioIcon from "./PortfolioIcon";
 
 const courses = {
@@ -24,7 +24,7 @@ export default function InterviewKickstart({ course }: { course: keyof typeof co
       <SectionHeading tone="learning" id={titleId} showAccent={false}>
         {item.heading}
       </SectionHeading>
-      <div className="rounded-xl border border-neutral-800 bg-black p-3 sm:p-4">
+      <div className={`rounded-xl border ${sectionTones.learning.border} bg-black p-3 sm:p-4`}>
         <div className="flex items-start gap-3">
           <PortfolioIcon name="graduation" />
           <div className="min-w-0 flex-1">

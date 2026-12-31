@@ -1,4 +1,4 @@
-import SectionHeading from "./SectionHeading";
+import SectionHeading, { sectionTones } from "./SectionHeading";
 import PortfolioIcon from "./PortfolioIcon";
 
 type LearningItem = {
@@ -24,7 +24,7 @@ export default function EngineeringFoundations() {
       <SectionHeading tone="learning" id="engineering-foundations-title" showAccent={false}>
         engineering foundations &amp; continuous learning
       </SectionHeading>
-      <div className="rounded-xl border border-neutral-800 bg-black p-3 sm:p-4">
+      <div className={`rounded-xl border ${sectionTones.learning.border} bg-black p-3 sm:p-4`}>
         <p className="text-xs text-neutral-300 leading-relaxed mb-4">
           Building toward applied AI engineering through structured study,
           hands-on development, and software engineering fundamentals.

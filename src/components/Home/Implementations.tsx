@@ -1,4 +1,4 @@
-import SectionHeading from "./SectionHeading";
+import SectionHeading, { sectionTones } from "./SectionHeading";
 import { IMPLEMENTATIONS } from "./conceptsData";
 
 export default function Implementations() {
@@ -15,7 +15,7 @@ export default function Implementations() {
             href={impl.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex flex-col gap-2 p-3 rounded-md border border-neutral-800 hover:border-neutral-700 hover:bg-neutral-900 transition-colors group"
+            className={`flex flex-col gap-2 p-3 rounded-md border ${sectionTones.implementations.border} hover:border-[#69B8DB] hover:bg-neutral-900 transition-colors group`}
           >
             <div className="flex items-center justify-between">
               <div className="w-8 h-8 shrink-0 bg-neutral-950 rounded-md border border-neutral-800 flex items-center justify-center font-mono text-[11px] text-neutral-500 group-hover:text-neutral-300 transition-colors">

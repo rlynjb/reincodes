@@ -1,4 +1,4 @@
-import SectionHeading from "./SectionHeading";
+import SectionHeading, { sectionTones } from "./SectionHeading";
 
 const roles = {
   "switch-fullstack-iii": {
@@ -62,7 +62,7 @@ export default function CareerExperience({ role }: { role: CareerRole }) {
       <SectionHeading tone="career" id={titleId} showAccent={false}>
         career experience · {item.company}
       </SectionHeading>
-      <article className="rounded-xl border border-neutral-800 bg-black p-3 sm:p-4">
+      <article className={`rounded-xl border ${sectionTones.career.border} bg-black p-3 sm:p-4`}>
         <h3 className="break-words text-sm font-medium">{item.title}</h3>
         <p className="mt-1 text-[11px] text-neutral-400">
           {item.period}{item.location ? " · " + item.location : ""}
