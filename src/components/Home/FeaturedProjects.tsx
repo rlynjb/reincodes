@@ -18,41 +18,6 @@ type Project = {
 };
 
 const projects: Project[] = [
-  /* Temporarily hidden from featured projects; restore when ready.
-  {
-    category: "agent-skill",
-    name: "Evaluate Skill",
-    subtitle: "DotSkills · 12-stage evaluation workflow",
-    description:
-      "Systematically test, diagnose, and improve agent skills through measurable evidence, regression checks, and human approval—not instruction review alone.",
-    href: "/projects/dotskills",
-    iconBg: "bg-[#E4E5F8]",
-    iconText: "text-[#373C78]",
-    initials: "ev",
-  },
-  {
-    category: "agent-skill",
-    name: "Refine Requirements",
-    subtitle: "DotSkills · Requirements engineering skill",
-    description:
-      "A codebase-first, guided skill that turns feature requests into evidence-backed functional and non-functional requirements, acceptance criteria, and stakeholder questions.",
-    href: "/projects/refine-requirements",
-    iconBg: "bg-[#E5F1E8]",
-    iconText: "text-[#285C45]",
-    initials: "rr",
-  },
-  {
-    category: "professional-work",
-    name: "AI-Assisted Ticket Sizing & Requirements Refinement",
-    subtitle: "Jira · Refine Requirements + Sprint Assessment · In progress",
-    description:
-      "Designing a workflow to gather Jira tickets, flag incomplete or conflicting scope, and use codebase context to support better-grounded story-point estimates.",
-    href: "/projects/reliable-ai-workflows",
-    iconBg: "bg-[#E1EAF2]",
-    iconText: "text-[#30546A]",
-    initials: "rw",
-  },
-  */
   {
     category: "personal-project",
     name: "LoomiConnect",
