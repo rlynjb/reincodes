@@ -38,7 +38,7 @@ export default function PersonalProject({ project }: { project: keyof typeof pro
       <SectionHeading tone="projects" id={titleId} showAccent={false}>
         {item.title}
       </SectionHeading>
-      <article className={`rounded-xl border ${sectionTones.projects.border} bg-black p-3 sm:p-4`}>
+      <article className={`rounded-xl border ${sectionTones.projects.border} ${sectionTones.projects.surface} p-3 sm:p-4`}>
         {item.subtitle && (
           <h3 className="break-words text-sm font-medium">{item.subtitle}</h3>
         )}

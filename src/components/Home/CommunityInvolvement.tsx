@@ -27,7 +27,7 @@ export default function CommunityInvolvement() {
       <SectionHeading tone="community" id="community-involvement-title" showAccent={false}>
         Linux Foundation · AGNTCon + MCPCon conference
       </SectionHeading>
-      <div className={`rounded-xl border ${sectionTones.community.border} bg-black p-3 sm:p-4`}>
+      <div className={`rounded-xl border ${sectionTones.community.border} ${sectionTones.community.surface} p-3 sm:p-4`}>
         <div className="flex items-start gap-3">
           <PortfolioIcon name="community" />
           <div className="min-w-0 flex-1">
@@ -48,7 +48,7 @@ export default function CommunityInvolvement() {
           developed.
         </p>
       </div>
-      <div className={`mt-3 rounded-xl border ${sectionTones.community.border} bg-black p-3 sm:p-4`}>
+      <div className={`mt-3 rounded-xl border ${sectionTones.community.border} ${sectionTones.community.surface} p-3 sm:p-4`}>
         <div className="flex items-start gap-3">
           <PortfolioIcon name="community" />
           <div className="min-w-0 flex-1">

@@ -24,7 +24,7 @@ export default function EngineeringFoundations() {
       <SectionHeading tone="learning" id="engineering-foundations-title" showAccent={false}>
         Linux Foundation · MCPA certification
       </SectionHeading>
-      <div className={`rounded-xl border ${sectionTones.learning.border} bg-black p-3 sm:p-4`}>
+      <div className={`rounded-xl border ${sectionTones.learning.border} ${sectionTones.learning.surface} p-3 sm:p-4`}>
         <div className="divide-y divide-neutral-800">
           {learning.map((item) => (
             <div key={item.title} className="flex items-start gap-3 py-3 first:pt-0 last:pb-0">

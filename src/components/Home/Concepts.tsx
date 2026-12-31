@@ -9,7 +9,7 @@ export default function Concepts() {
         concepts · interactive visualizers
       </SectionHeading>
 
-      <div className={`grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-6 rounded-xl border ${sectionTones.visualizers.border} bg-black p-3 sm:p-4`}>
+      <div className={`grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-6 rounded-xl border ${sectionTones.visualizers.border} ${sectionTones.visualizers.surface} p-3 sm:p-4`}>
         {CONCEPT_CATEGORIES.map((category) => (
           <div key={category.name}>
             <div className="font-heading text-[13px] font-medium text-neutral-300 mb-2 px-2">
